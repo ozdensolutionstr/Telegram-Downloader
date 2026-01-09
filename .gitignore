@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Environment
+.env
+
+# IDEs
+.idea/
+.vscode/
+
+# Dependencies
+venv/
+*.egg-info/
